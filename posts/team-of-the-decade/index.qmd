@@ -1,0 +1,137 @@
+---
+title: "Who were the best English team of each decade?"
+author: "John Knight"
+date: 2026-12-02
+date-format: "D MMMM YYYY"
+description: "Looking at the top 5 teams for points scored in each decade of the English top-flight." 
+format:
+  html:
+    title-block-categories: true
+categories: ["statistics", "football"]
+execute: 
+  echo: false
+eval: true
+message: false
+warning: false
+engine: knitr
+editor: source
+image: man_united_1999.png
+---
+
+::: {.centered-block}
+<img src="man_united_1999.png"/>
+<em>Manchester United celebrate their 1999 title win (Wikimedia Commons)</em>
+:::
+
+Recently a question occurred to me: who were the best team in each decade of the English top flight? So I calculated the ranking of teams for every decade based on points scored from the 1st of January in the first year to the 31st of December in the tenth year. 
+
+Try and have a guess -- I'm sure most of you will get the more recent ones, but it gets trickier as we go back in time. So here we go, starting with the 1880s...
+
+::: {.centered-block}
+<img src="1880s_top5.png"/>
+:::
+
+Ok, this one's not really a decade because the Football League was only established in 1888 with 12 teams. Nonetheless, let's give **Preston North End** their due appreciation. Not only did Preston win the first two league titles, they added the 1889 FA Cup to seal the first ever double.
+
+::: {.centered-block}
+<img src="1890s_top5.png"/>
+:::
+
+The English *clasico* of the 1890s was undoubtedly **Aston Villa** versus **Sunderland**. They won seven league titles between them in the decade, and Villa added another in 1900.
+
+The Football League was mostly comprised of teams from the North and Midlands at this stage. But due to more relaxed wage restrictions, teams from the rival Southern League became more competitive and reached three consecutive FA Cup finals around the turn of the century, with **Southampton** losing twice and **Tottenham Hotspur** victorious in 1901.
+
+::: {.centered-block}
+<img src="1900s_top5.png"/>
+:::
+
+The great era of **Newcastle United** who won three league titles in the 20th century's first decade. Bizarrely, the Magpies lost 9-1 at home to local rivals **Sunderland** in December 1908 but still won that season's championship! 
+
+Tom Watson (not that one), having led Sunderland to three titles in the 1890s, became the first manager to win the league with two different clubs as he led **Liverpool** to first place in 1901 and 1906. 
+
+::: {.centered-block}
+<img src="1910s_top5.png"/>
+:::
+
+Football in the 1910s was brought to a halt by the First World War from 1914-1918. This proved to be a turning point for some of the Victorian era's powerhouses -- **Aston Villa**, **Sunderland** and **Blackburn Rovers** had won 13 league titles between them prior to the war but have since won only one each: Sunderland in 1936, Villa in 1981, and Blackburn in 1995. 
+
+Following the war, **Arsenal** were controversially promoted to Division One despite having only finished 5th in the last season's Division Two, aided by the connections of their wealthy owner and Conservative MP Henry Norris. They remain there to this day. 
+
+::: {.centered-block}
+<img src="1920s_top5.png"/>
+:::
+
+**Liverpool** gained the most points in the 1920s and won back-to-back league titles in 1922 and 1923. That was followed by the unlikely dynasty of **Huddersfield Town** who appeared in Division One for the first time ever in 1920, and then from 1922 onwards embarked on a run of 3rd-1st-1st-1st-2nd-2nd. Manager Herbert Chapman was the architect of Huddersfield's success but he left for **Arsenal** after overseeing the first two championships.
+
+::: {.centered-block}
+<img src="1930s_top5.png"/>
+:::
+
+Herbert Chapman continued his success down in London as **Arsenal** became the first team from the South to win the Football League in 1931, then followed it up with another four titles by the end of the decade. Chapman was a pioneer of counterattacking football -- the novel idea that instead of just playing all-out attack, you could sit back and wait for the opposition to come forward, then pounce on the space they had left behind.
+
+::: {.centered-block}
+<img src="1940s_top5.png"/>
+:::
+
+The first half of the 1940s were wiped out by the Second World War. **Manchester United** had been in Division Two for six of the last eight seasons prior to the war, but they were completely transformed, finishing 2nd in each of the three seasons after football's resumption. 
+
+The 40s were undoubtedly the golden age for **Portsmouth** -- they won the last pre-war FA Cup in 1939, meaning they were the holders for seven years, and then won the league in both 1948-49 and 1949-50.
+
+::: {.centered-block}
+<img src="1950s_top5.png"/>
+:::
+
+**Manchester United** continued their impressive post-war form into the 1950s as they rattled off titles in 1952, 1956 and 1957 before the devastating Munich air crash of 1958. Their chief rivals in the decade were **Wolverhampton Wanderers** who won three league championships under Stan Cullis and were proclaimed as "champions of the world" by the *Daily Mail* after beating Hungarian side Honved at Molineux. 
+
+**Blackpool** were the decade's 4th-strongest side, aided by Stanley Matthews who was still going strong in the first team at the age of 44 as the calendar reached 1960. 
+
+::: {.centered-block}
+<img src="1960s_top5.png"/>
+:::
+
+The 1960s were a competitive decade. **Tottenham Hotspur** became the first team in the 20th century to win the league and FA Cup double in 1960-61, then the first English team to win a European trophy in 1963. **Manchester United** bounced back from the Munich disaster to win the league in 1965 and 1967 then the European Cup in 1968. **Liverpool** were promoted in 1962 under Bill Shankly, then won the First Division title in 1964 and 1966. **Leeds United** came up shortly afterwards in 1964 and never finished outside the top 4 for the rest of the decade. But it was **Everton** who amassed the most league points across the 60s. The Toffees finished outside the top 6 only once between the 1960-61 and 1969-70 seasons. 
+
+::: {.centered-block}
+<img src="1970s_top5.png"/>
+:::
+
+The 1970s saw the beginning of the **Liverpool** dynasty as the Reds won four league titles as well as consecutive European Cups in 1977 and 1978. **Leeds United** had some outrageous consistency in the ten years following their 1964 promotion, going 2-2-4-4-1-2-2-2-3-1, but despite their success there is a sense of "what might have been" -- as well as those five second-place finishes they were runners-up three times in the FA Cup as well as in the European Cup and Cup Winners' Cup.
+
+Meanwhile, **Derby County** surprisingly won the league twice -- the first of which was orchestrated by Brian Clough, who incredibly joined their neighbours **Nottingham Forest** later in the decade and led them to a league title and two European Cups.
+
+::: {.centered-block}
+<img src="1980s_top5.png"/>
+:::
+
+In a decade of economic decline under the Thatcher government, Merseyside clubs nonetheless won eight league titles in the 1980s as well as three FA Cups, four league cups, two European Cups and the Cup Winners' Cup. **Liverpool** fans will be keen to point out that the Reds won the lion's share (14 of the 18) but it was a great decade for **Everton**, the last time they were really a significant force in English football. 
+
+One of the great unanswerable questions is what would have happened without the Heysel ban -- in a time where English clubs had won seven of the previous nine finals, Everton were unable to enter the 1985-86 or 1987-88 European Cups, won by Steaua Bucharest and PSV Eindhoven respectively. 
+
+::: {.centered-block}
+<img src="1990s_top5.png"/>
+:::
+
+The 1990s saw a clear shift from the end of the great **Liverpool** era to the start of the **Manchester United** one. After a [spectacular collapse](https://substack.com/home/post/p-197705314) in 1991-92, Alex Ferguson oversaw five title wins in the rest of the decade, then the famous treble win in 1999. 
+
+**Leeds United**, having spent the majority of the 1980s in the Second Division, enjoyed a meteoric rise after promotion in 1990, winning the league in 1992 and then embarking on a huge spending spree near the end of the decade under chairman Peter Ridsdale. It didn't end well. 
+
+::: {.centered-block}
+<img src="2000s_top5.png"/>
+:::
+
+**Manchester United** continued their dominance in the 2000s despite the emergence of **Chelsea** who were bankrolled by the legitimate and respectable Russian businessman Roman Abramovich. United won three of the first four titles of the decade and rattled off consecutive championships from 2007-2009 with the team many consider to be Fergie's greatest, starring the two great forwards Wayne Rooney and Cristiano Ronaldo. 
+
+**Arsenal** won the league unbeaten in 2004 but they seemed to suffer more than anyone from Chelsea's arrival on the scene and didn't win it again for more than 20 years. The dominance of the new "big four" can be demonstrated by the fact **Aston Villa** ended with the 5th-most points in the decade despite never finishing higher than 6th in any season.
+
+::: {.centered-block}
+<img src="2010s_top5.png"/>
+:::
+
+The 2010s are a decade that will be looked back upon with a big asterisk as two of its most successful sides, **Chelsea** and **Manchester City**, were subsequently found guilty of financial cheating. Chelsea received a relative slap on the wrist, while City's punishment is yet to be announced. 
+
+**Liverpool** returned to relevance under Jurgen Klopp and finished the decade like a train, building an unassailable lead at the start of 2019-20 that they would eventually wrap up during the Covid lockout games. **Tottenham Hotspur** finally cracked the big four's strangehold on the Champions League places in 2010 and then made the top 4 a further five times in the 2010s, never finishing outside the top 6. 
+
+
+{{< include ../../includes/_article_footer.qmd >}}
+
+© 2026 John Knight. All rights reserved.

@@ -1,0 +1,109 @@
+---
+title: "Why I don't like the Monty Hall and Tuesday Boy probability riddles"
+author: "John Knight"
+date: 2026-12-18
+date-format: "D MMMM YYYY"
+description: "It's not really a paradox once you remove the ambiguous wording" 
+format:
+  html:
+    title-block-categories: true
+categories: ["statistics"]
+execute: 
+  echo: false
+eval: true
+message: false
+warning: false
+engine: knitr
+editor: source
+image: "The Monty Hall Goat Reveal.png"
+---
+
+::: {.centered-block}
+<img src="The Monty Hall Goat Reveal.png"/>
+:::
+
+I recently saw the [Tuesday Boy](https://www.theactuary.com/2020/12/02/tuesdays-child) paradox doing the rounds again. I'll explain that one lower down, but first let's start with a famous probability riddle that most people are familiar with: the **Monty Hall** problem.
+
+>Suppose you're on a game show, and you're given the choice of three doors. Behind one door is a car, and behind the other two are goats. You pick a door, and the host, who knows what's behind the doors, opens another door revealing a goat. He then asks if you want to stick with your door or pick the other unopened door. Should you switch?
+
+The standard thought process for most people is that there are now only two possible doors, with the car equally likely to be behind either one, so it doesn't matter whether they switch. That was certainly my instinct when I first heard the question many years ago, but conditional probability shows that actually, you should switch.
+
+If you stick with your original pick then the only way you can get the car is if you originally chose it from the three doors (p = $\frac{1}{3}$). If you did not pick the car with your original pick (p = $\frac{2}{3}$) then the car must now be behind the other door, since the other goat door has been taken out of the equation.
+
+I have never been fully satisfied with this solution. Mathematically it checks out, but there are some assumptions here that aren't really stated in the question. It is implied that the host (Monty) will *always* reveal a goat in one of the other doors after you make your first choice, in which case yes, switching is a no-brainer.
+
+But in a real situation where you hadn't seen this game played before, you made your original choice and then he revealed a goat behind one of the other doors, you would have to assess what was Monty's motivation for doing this?
+
+- It's a standard part of the game's rules.
+- Monty is a nice fella, he's trying to help you out!
+- Monty doesn't like giving away cars so he's trying to throw you off the scent.
+
+This becomes a rather more difficult conditional probability problem, involving the sort of Bayesian thinking that we all use to make decisions every day.
+
+Let's assume the first option, that this is a standard part of the rules. When you frame the question with that part clearly explained, suddenly it doesn't seem so paradoxical:
+
+>Suppose you're on a game show, and you're given the choice of three doors. Behind one door is a car, and behind the other two are goats. You pick a door, and if you didn't pick the car, the host will reveal which of the other two doors has a goat behind it. If you did pick the car, he will just open one of the other two doors at random. He then asks if you want to stick with your door or pick the other unopened door. Should you switch?
+
+Of course, people don't generally describe the question in those terms even though understanding Monty's behaviour is crucial to getting the answer right. It's a bit of a trick question in my opinion.
+
+# The Tuesday Boy problem
+
+>You meet a new colleague who tells you “I have two children, one of whom is a boy.”  What is the probability that both your colleague’s children are boys?
+
+Similar to the Monty Hall problem, you are supposed to fall into the trap of thinking the remaining child could equally be a boy or a girl, so the probability is $\frac{1}{2}$. However, since the four permutations of two children's sexes are {BB, BG, GB, GG}, you are now left with the equally likely {BB, BG and GB}, so the answer is $\frac{1}{3}$.
+
+Where this riddle gets really weird is when you throw in the day of the week:
+
+>You meet a new colleague who tells you “I have two children, one of whom is a boy who was born on a Tuesday.” What is the probability that both your colleague’s children are boys?
+
+By adding this seemingly irrelevant detail, the conditional probability changes from $\frac{1}{3}$ to $\frac{13}{27}$, pretty close to $\frac{1}{2}$. Why is this?
+
+Instead of starting off with {BB, BG, GB, GG} there are now seven possible days of the week for each child, so 49 for each of the four pairs. If we number Monday-Sunday as 1-7 then it would be {B1B1, B1B2, ... , G7G6, G7G7} for a total of 4 * 7 * 7 = 196 permutations.
+
+Once we learn that one of the children is a boy born on a Tuesday (B2) that leaves us with {B1B2, B2B2, B3B2, B4B2, B5B2, B6B2, B7B2, G1B2, G2B2, G3B2, G4B2, G5B2, G6B2, G7B2, B2B1, B2B3, B2B4, B2B5, B2B6, B2B7, B2G1, B2G2, B2G3, B2G4, B2G5, B2G6, B2G7} so we have 27 permutations, 13 of which contain two boys.
+
+It's a fun way to demonstrate conditional probability. But similar to the Monty Hall problem, I don't really accept this as a valid question in the way it is typically framed.
+
+If a new colleague told me they had two children, one of whom is a boy, then to me that implies the other child is a girl. Otherwise you would say you had two boys. That may seem pedantic, but the method of discovering new information is crucial to understanding conditional probability. 
+
+Again, we can frame the question in a more realistic way which makes the answer much more easy to reach:
+
+>You meet a new colleague who tells you “I have two children.”  You ask if either of them are boys, and he tells you "yes". What is the probability that both your colleague’s children are boys?
+
+Essentially all you know now is that he's not a #girldad and you are picking from {BB, BG, GB}. Interestingly, if we establish *which* of their children is a boy, that changes things.
+
+>You meet a new colleague who tells you “I have two children.”  You ask if the eldest one is a boy, and he tells you "yes". What is the probability that both your colleague’s children are boys?
+
+This one is much simpler because if we order the children with the eldest first, then we have ruled out both GB and GG, we are left with just {BG, BB} and it is a $\frac{1}{2}$ chance. 
+
+Where the riddle gets really problematic is the introduction of Tuesday. Intuitively, most of us think this extra information should make no difference. Indeed, by an extension of this logic, the author explains that if we replace "born on a Tuesday" with "born on Christmas Day" then the probability becomes $\frac{729}{1459}$, even closer to $\frac{1}{2}$.
+
+So why does this information change things? If your colleague showed up to work one day with his son Thomas, then asking him what day of the week Thomas was born would make no difference to the 50% chance that Thomas' sibling is also a boy. 
+
+But the key here is we are talking about having *at least* one boy, and so you can't really ask them about a specific boy. The reason Tuesday increases the probability of BB is because BB families get two bites at the cherry of having a Tuesday boy. 
+
+Think about it. If you know a family that has two children, and you start asking them questions like "do you have a boy who plays baseball?" or "do you have a boy whose name starts with the letter C?", these questions are more likely to be answered "yes" by a family with two boys than a family with one boy. 
+
+If, having established they have at least one boy, you asked them to pick one boy at random and tell you what day he was born, then you get no information about the other child and you are still just choosing from {BB, BG, GB}, so the probability is $\frac{1}{3}$. If you instead followed up with "and do you have a boy born on a Tuesday?" then the $\frac{13}{27}$ would hold.
+
+What a mad conversation that would be though.
+
+# False positives
+
+Let's consider a more practical example of conditional probability. Suppose there is a rare disease that affects 1 in 1,000 people. There is a diagnostic test that is highly sensitive and specific: if you have the disease, there is a 99% chance you will test positive, and if you don't have the disease there is a 99% chance you will test negative. You take the test, and the result is positive. What is the probability that you have the disease?
+
+Instinctively, many people would say 99% but it is actually much lower, less than 1 in 10. Why?
+
+Imagine 100,000 people take the test. Of those 100,000 people, 100 have the disease. Of those 100, 99 will test positive. Meanwhile, a whopping 99,900 people do NOT have the disease, and 1% of them (999 people) will receive a false positive. After receiving a positive test you are now in the subset of 99 true positives and 999 false positives, so your conditional probability of having the disease is now $\frac{99}{1098}$ which is just over 9%.
+
+Conditional probability is fascinating and unintuitive, and riddles can be a fun way to demonstrate these concepts. But I don't think questions need to be framed in a deliberately ambiguous or unrealistic way. That just makes them trick questions. 
+
+Finally, in the interest of clarifying assumptions, I should practise what I preach. All calculations in this article were done under the following assumptions:
+
+ - Each child has a 50% chance of being either male or female.
+ - Children's birthdays are uniformly distributed by weekday and date.
+ - Children's birthdays and sexes are independent from their siblings.
+ - The person taking the disease test is randomly drawn from the population rather than someone already suspected of having a higher risk of the disease.
+ 
+ 
+© 2026 John Knight. All rights reserved.

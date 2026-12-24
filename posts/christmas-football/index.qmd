@@ -1,0 +1,124 @@
+---
+title: "A history of Christmas football in England"
+author: "John Knight"
+date: 2026-12-23
+date-format: "D MMMM YYYY"
+description: "Boxing Day has always been big, and they used to play on Christmas Day too!" 
+format:
+  html:
+    title-block-categories: true
+categories: ["statistics", "football", "Christmas"]
+execute: 
+  echo: false
+eval: true
+message: false
+warning: false
+engine: knitr
+editor: source
+image: christmas_game.png
+---
+
+::: {.centered-block}
+<img src="christmas_game.png"/>
+<em>Definitely not an AI slop picture of a wintry football scene.</em>
+:::
+
+<br>
+
+Christmas matches are one of the most distinct and beloved features of English football. Last year there was uproar, because we only had a single top-flight fixture on Boxing Day: Manchester United versus Newcastle. 
+
+Why was that? And how unusual is it?
+
+The chart below shows the number of top-flight fixtures played on each day over the festive period (Christmas Eve to New Year's Day) throughout the history of English football. A darker shade of blue represents more matches on that date.
+
+::: {.centered-block}
+<img src="christmas_fixture_calendar.png"/>
+:::
+
+Boxing Day is always a major day in the footballing calendar, so what was different about last year? In 2025, Boxing Day fell on a **Friday**, which led the Premier League's organizers to decide that the bulk of games should be played on Saturday the 27th. But this is not normal -- in the other most recent Friday Boxing Days (2014, 2008, 2003, 1997) the standard was that you had a full slate on Friday the 26th and then another full slate on Sunday the 28th. Everyone loved it!
+
+The last year where we had no Boxing Day football was 1982. Prior to that, there was no Boxing Day football in 1976, 1971, 1965, 1954, or 1948. Why? They were all **Sundays**, and Britain still had the legacy of church influence.
+
+In fact, Sunday football was incredible rare in England up until the 1980s. Saturday was generally the football day, with about a quarter of matches in midweek, until Sunday suddenly took off.
+
+::: {.centered-block}
+<img src="weekday_fixture_percentages.png"/>
+:::
+
+You may have noticed from the earlier chart that up to the 1950s, **Christmas Day** football was normal. And if Christmas Day fell on a Sunday, they would play on Christmas Eve. It's interesting to see how religious and societal conventions have shifted -- Christmas Day hasn't seen a fixture for 60 years now, and Christmas Eve matches are rare.
+
+As you can see below, Boxing Day has held more fixtures in the English top flight than any other date -- almost twice as many as the next highest, New Year's Day. The next three highest dates are all in the Christmas period too (27th, 25th, and 28th of December).
+
+::: {.centered-block}
+<img src="fixtures_by_calendar_date.png"/>
+:::
+
+<br>
+
+## Do Boxing Day games tend to have lots of goals?
+
+One graphic that tends to resurface every year around Christmas is the mad set of scores from the First Division on Boxing Day 1963:
+
+::: {.centered-block}
+<img src="boxing_day_1963.png"/>
+:::
+
+<br>
+
+Even by the standards of the high-scoring 1960s, this was fairly wild. Highlights included Fulham putting 10 past Ipswich, with Bobby Robson among the scorers against his future club; Blackburn winning 8-2 at West Ham, a nicely symmetrical 4-1 win in each half; and Liverpool beating Stoke 6-1 for Bill Shankly's 100th win, Roger Hunt scoring four times.
+
+Is this a thing in general though? Are Boxing Day games higher scoring than other dates? Perhaps players are feeling lethargic after a few too many beers and yorkshire puddings, and defensive effort drops off a bit?
+
+I set up a Poisson regression to predict the number of goals in an English top flight match, including an `is_boxing_day` variable to see if that was significant. Seasons were categorised into decades to account for changes in scoring rate throughout the years. I also included an interaction between time and `is_boxing_day` in case the effect has changed over time. The results? Negligible. Almost zero difference between Boxing Day and other dates, so it seems 1963 was just an outlier.
+
+An interesting epilogue to the aforementioned 1963 Boxing Day is that the same teams played the reverse set of fixtures two days later on the 28th. Here are the results:
+
+::: {.centered-block}
+<img src="div_one_dec_28_1963.png"/>
+:::
+
+<br>
+
+Some stunning turnarounds here. Ipswich avenged their 10-1 defeat at Fulham by beating them 4-2; Manchester United won 5-1 against Burnley, having been beaten 6-1 on Boxing Day at Turf Moor; and West Ham travelled up to Lancashire after their 8-2 home defeat and won 3-1 at Blackburn. 
+
+This interesting quirk of playing the same team twice over Christmas was a regular feature of English football until 1967, when it disappeared and (so far) has not returned. 
+
+The biggest turnarounds in any of these pairs of games were Ipswich-Fulham, as described above, and Everton-Sunderland in 1934 which was also an 11-goal swing: Everton beat Sunderland 6-2 at Goodison Park on Christmas Day, then Sunderland got revenge the next day, winning 7-0 at Roker Park.
+
+The biggest aggregate win by one team over another was Tottenham Hotspur over Middlesbrough in 1952. Spurs beat Boro 7-1 at White Hart Lane, then rubbed salt into the wounds by also winning 4-0 up at Ayresome Park for a 10-goal aggregate margin.
+
+## Boxing Day derbies
+
+Finally, there is another historical aspect of Christmas football that you might hear sung about on the terraces: local derbies. 
+
+> | Hark now hear
+> | The Wednesday sing
+> | United ran away
+> | And we will fight for evermore
+> | Because of Boxing Day
+
+I've chosen Sheffield Wednesday and Sheffield United as the example here but lots of fans sing this song about their rivals. This obviously dates back to the peak hooligan era, the idea of one set of supporters being chased away by another.
+
+But why Boxing Day? Was it a regular thing to stage local derbies on Boxing Day?
+
+The game in question, **Sheffield Wednesday 4-0 Sheffield United** was played on the 26th of December, 1979 in the old Third Division. Decent crowd to be fair: more than 49,000! But this is the only time the two Sheffield clubs have met on Boxing Day since 1908.
+
+What about other local derbies? It's never been especially common but there did seem to be a spike around the late 1970s and the early 1980s. For example, between 1976 and 1983, Spurs played Arsenal twice on Boxing Day and twice on the 27th of December.
+
+There has never been a Merseyside derby on Boxing Day, but Liverpool played Manchester United on Boxing Day in 1978, 1979 and 1980. Norwich played Ipswich on four consecutive Boxing Days from 1977 to 1980. 1979 in particular seems to be a year they decided to schedule local derbies on Boxing Day: as well as the aforementioned Sheffield Wednesday v Sheffield United, Arsenal v Tottenham, Liverpool v Manchester United and Norwich v Ipswich, there was Brighton v Crystal Palace and Watford v Luton. We can save the "what is a derby" debate for another time, but they are clearly all feisty fixtures.
+
+Coincidentally, the Christmas number one in the UK in 1978 was [Mary's Boy Child](https://youtu.be/cmm1gt_2SkQ) by Boney M, and so the terrace song was born. But the authorities evidently realised the combination of hooliganism, local derbies and everyone being off work and boozed up probably wasn't a good idea, so we haven't seen many local derbies over Christmas since then.
+
+That's probably fair enough, but what about the Christmas home & away matches against the same team? I kind of like it. I suppose you could argue it's a bit unfair from a competitive standpoint, as you might face a team with massive injury problems and benefit twice. But there's no guarantee at the start of the season who will benefit from this, so it's not that different from the rest of the fixture list really.
+
+Regardless of all that, I'm looking forward to the bevy of fixtures that awaits us over the festive period and I hope you all have a merry Christmas and a happy new year. Enjoy the football!
+
+
+{{< include ../../includes/_article_footer.qmd >}}
+
+© 2026 John Knight. All rights reserved.
+
+
+
+
+

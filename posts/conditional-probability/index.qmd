@@ -3,7 +3,7 @@ title: "Why I don't like the Monty Hall and Tuesday Boy probability riddles"
 author: "John Knight"
 date: 2026-12-18
 date-format: "D MMMM YYYY"
-description: "It's not really a paradox once you remove the ambiguous wording" 
+description: "It's not really a paradox once you remove the ambiguous wording." 
 format:
   html:
     title-block-categories: true

@@ -10,7 +10,6 @@
   {
     "listing": "/dashboards/index.html",
     "items": [
-      "/dashboards/contexg-league-tables/index.html",
       "/dashboards/election-2020-tableau/index.html"
     ]
   },
